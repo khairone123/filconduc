@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Data et logs
+data/
+logs/
+
+# Secrets
+.env
+
+# Binaires
+minio.exe
+
+# Airflow
+airflow/
+
+# IDE
+.vscode/
+.idea/

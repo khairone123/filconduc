@@ -1,0 +1,10 @@
+﻿apache-airflow-providers-amazon
+boto3
+requests
+beautifulsoup4
+lxml
+pandas
+pyspark==3.4.1
+pytest
+pytest-cov
+python-dotenv
